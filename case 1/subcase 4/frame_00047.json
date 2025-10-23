@@ -1,0 +1,46 @@
+{
+  "seal_detected": true,
+  "wire_status": "flared",
+  "case_detected": "case_1",
+  "components_detected": {
+    "tarpaulin": true,
+    "rope": true,
+    "nut": true,
+    "black_seal_box": true
+  },
+  "connection_checks": {
+    "wire_through_tarpaulin": {
+      "confidence": 0.07,
+      "result": "fail",
+      "reason": "Wire is not observed piercing the yellow tarpaulin or its grommet."
+    },
+    "wire_around_rope": {
+      "confidence": 0.94,
+      "result": "pass",
+      "reason": "Wire loops at least once around the visible portion of the blue rope."
+    },
+    "wire_through_nut": {
+      "confidence": 0.91,
+      "result": "pass",
+      "reason": "Wire passes clearly through the steel nut's central hole."
+    },
+    "wire_connects_two_nuts": {
+      "confidence": 0.0,
+      "result": "not_applicable",
+      "reason": "Case 1 configuration."
+    }
+  },
+  "connection_summary": {
+    "connections_detected": [
+      "rope",
+      "nut"
+    ],
+    "connections_missing": [
+      "tarpaulin"
+    ],
+    "total_confidence": 0.64,
+    "connection_status": "not secured"
+  },
+  "final_result": "connection not proper",
+  "threshold_used": 0.89
+}

@@ -1,0 +1,46 @@
+{
+  "seal_detected": true,
+  "wire_status": "flared",
+  "case_detected": "case_2",
+  "components_detected": {
+    "tarpaulin": false,
+    "rope": false,
+    "nut": true,
+    "black_seal_box": true
+  },
+  "connection_checks": {
+    "wire_through_tarpaulin": {
+      "confidence": 0.0,
+      "result": "not_applicable",
+      "reason": "No yellow tarpaulin visible in Case 2."
+    },
+    "wire_around_rope": {
+      "confidence": 0.0,
+      "result": "not_applicable",
+      "reason": "No blue rope visible in Case 2."
+    },
+    "wire_through_nut": {
+      "confidence": 0.90,
+      "result": "not_applicable",
+      "reason": "Not applicable in Case 2."
+    },
+    "wire_connects_two_nuts": {
+      "confidence": 0.95,
+      "result": "pass",
+      "reason": "Wire passes through both nuts. The connection appears secure."
+    }
+  },
+  "connection_summary": {
+    "connections_detected": [
+      "nut_right",
+        "nut_left"
+    ],
+    "connections_missing": [
+    
+    ],
+    "total_confidence": 0.92,
+    "connection_status": "secured"
+  },
+  "final_result": "connection proper",
+  "threshold_used": 0.89
+}

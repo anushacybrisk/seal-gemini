@@ -1,0 +1,52 @@
+{
+  "seal_detected": true,
+  "wire_status": "flared",
+  "case_detected": "case_1",
+  "components_detected": {
+    "tarpaulin": true,
+    "rope": true,
+    "nut": true,
+    "black_seal_box": true
+  },
+  "connection_checks": {
+    "wire_through_tarpaulin": {
+      "confidence": 0.10,
+      "result": "fail",
+      "reason": "Wire is routed outside the yellow tarpaulin and does not pass through any grommet or hole."
+    },
+    "wire_around_rope": {
+      "confidence": 0.92,
+      "result": "pass",
+      "reason": "Wire makes a full loop around the blue rope, locking it securely before continuing toward the nut."
+    },
+    "wire_through_nut": {
+      "confidence": 0.95,
+      "result": "pass",
+      "reason": "Wire enters and exits through the nut’s aperture with clear tension, indicating a proper threaded path."
+    },
+    "wire_locked_in_seal": {
+      "confidence": 0.88,
+      "result": "pass",
+      "reason": "Wire end is inserted into the black seal box, though slight flaring is visible near the entry point."
+    },
+    "wire_connects_two_nuts": {
+      "confidence": 0.0,
+      "result": "not_applicable",
+      "reason": "Single-nut Case 1 configuration confirmed."
+    }
+  },
+  "connection_summary": {
+    "connections_detected": [
+      "rope",
+      "nut",
+      "seal_box"
+    ],
+    "connections_missing": [
+      "tarpaulin"
+    ],
+    "total_confidence": 0.72,
+    "connection_status": "partially secured"
+  },
+  "final_result": "connection not proper",
+  "threshold_used": 0.89
+}

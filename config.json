@@ -1,0 +1,16 @@
+{
+  "model_name": "gemini-2.5-flash",
+  "confidence_threshold": 0.89,
+  "output_directory": "results",
+  "supported_image_formats": [".jpg", ".jpeg", ".png"],
+  "case_directories": [
+    "case 0",
+    "case 1",
+    "case 2"
+  ],
+  "retry_on_failure": true,
+  "max_retries": 3,
+  "save_individual_results": true,
+  "generate_summary_report": true,
+  "generate_text_report": true
+}
